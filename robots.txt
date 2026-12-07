@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /anteprime/
+
+Sitemap: https://bee-studio.it/sitemap.xml
