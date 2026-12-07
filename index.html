@@ -1098,6 +1098,7 @@ form.addEventListener('submit', async (e) => {
     const res = await fetch('https://api.web3forms.com/submit', {method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
     const out = await res.json();
     if (!out.success) throw new Error();
+    window.bsConta && bsConta('form');
     track('Richiesta inviata',{attivita:raw.attivita,servizio:raw.servizio,budget:raw.budget});
     setTimeout(()=>{window.location.href = 'grazie.html';},300);
   } catch {
@@ -1108,5 +1109,6 @@ form.addEventListener('submit', async (e) => {
 });
 </script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d14350d9561e465fb58ba4c69b7bda94"}'></script><!-- End Cloudflare Web Analytics -->
+<script>(()=>{const U="https://beestudio-contatori.simone-malloggi.workers.dev/e?t=";window.bsConta=t=>{try{navigator.sendBeacon(U+t)}catch(e){}};document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a[href]");if(!a)return;const h=a.getAttribute("href")||"";if(/wa\.me|whatsapp/i.test(h))bsConta("wa");else if(/^tel:/i.test(h))bsConta("tel")},true)})();</script>
 </body>
 </html>
