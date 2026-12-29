@@ -152,8 +152,8 @@ p+p{margin-top:1.1em}
 
 /* richiesta */
 .richiesta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--crema)}
-.richiesta .foto{min-height:640px}
-.richiesta .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.richiesta .foto{min-height:max(640px,40vw)}
+.richiesta .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
 .richiesta>div:last-child{align-self:center;padding:clamp(56px,7vw,120px) var(--lato) clamp(56px,7vw,120px) clamp(20px,6vw,110px)}
 .richiesta p{max-width:32em}
 .bottone{display:inline-flex;align-items:center;gap:14px;margin:36px 0;padding:19px 32px;border-radius:99px;background:linear-gradient(100deg,#e3b45c,#f7dfa6 40%,#fffaf0 50%,#f7dfa6 60%,#e3b45c) 0 0/220% 100%;color:var(--espresso);font-size:19px;font-weight:700;line-height:1.25;text-decoration:none;box-shadow:0 18px 36px -14px rgb(138 100 38/.75);transition:background-position .7s,transform .3s}
@@ -211,6 +211,22 @@ footer svg{width:26px;height:26px;color:var(--oro)}
   .archi .centro{order:-1;grid-column:1/-1;padding-bottom:44px}
   .archi .logo{width:230px;margin-bottom:24px}
   .archi .arco{min-height:270px;padding:70px 12px 40px;font-size:16px}
+}
+/* schermi molto larghi */
+@media(min-width:1800px){
+  body{font-size:22px}
+  .voci a{font-size:19px}
+  .durata{font-size:20px}.sotto-t{font-size:24px}
+  .corso .testo,.nota .testo{font-size:23px}
+  .bio .testo{font-size:24px}
+  .percorsi header p:last-child{font-size:25px}
+  .bottone{padding:23px 40px;font-size:23px}
+  .frase{font-size:76px}
+  .hero-home .frase{font-size:64px}
+  .hero-home .logo{width:440px}
+  h2{font-size:88px}
+  .singolo figure{width:min(100%,620px)}
+  .archi{max-width:1700px}
 }
 /* tablet in verticale */
 @media(min-width:761px) and (max-width:960px){
